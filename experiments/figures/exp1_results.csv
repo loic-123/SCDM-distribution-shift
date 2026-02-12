@@ -1,0 +1,451 @@
+shift_type,probe_name,run_id,detection_delay
+Mean shift,Body (KS),0,13.0
+Mean shift,Body (KS),1,11.0
+Mean shift,Body (KS),2,11.0
+Mean shift,Body (KS),3,13.0
+Mean shift,Body (KS),4,18.0
+Mean shift,Body (KS),5,9.0
+Mean shift,Body (KS),6,15.0
+Mean shift,Body (KS),7,9.0
+Mean shift,Body (KS),8,14.0
+Mean shift,Body (KS),9,13.0
+Mean shift,Body (KS),10,9.0
+Mean shift,Body (KS),11,9.0
+Mean shift,Body (KS),12,9.0
+Mean shift,Body (KS),13,12.0
+Mean shift,Body (KS),14,11.0
+Mean shift,Body (KS),15,12.0
+Mean shift,Body (KS),16,11.0
+Mean shift,Body (KS),17,12.0
+Mean shift,Body (KS),18,9.0
+Mean shift,Body (KS),19,12.0
+Mean shift,Body (KS),20,11.0
+Mean shift,Body (KS),21,12.0
+Mean shift,Body (KS),22,12.0
+Mean shift,Body (KS),23,7.0
+Mean shift,Body (KS),24,10.0
+Mean shift,Body (KS),25,10.0
+Mean shift,Body (KS),26,10.0
+Mean shift,Body (KS),27,13.0
+Mean shift,Body (KS),28,15.0
+Mean shift,Body (KS),29,10.0
+Mean shift,Body (KS),30,11.0
+Mean shift,Body (KS),31,8.0
+Mean shift,Body (KS),32,16.0
+Mean shift,Body (KS),33,12.0
+Mean shift,Body (KS),34,10.0
+Mean shift,Body (KS),35,12.0
+Mean shift,Body (KS),36,13.0
+Mean shift,Body (KS),37,10.0
+Mean shift,Body (KS),38,12.0
+Mean shift,Body (KS),39,10.0
+Mean shift,Body (KS),40,7.0
+Mean shift,Body (KS),41,15.0
+Mean shift,Body (KS),42,11.0
+Mean shift,Body (KS),43,13.0
+Mean shift,Body (KS),44,11.0
+Mean shift,Body (KS),45,11.0
+Mean shift,Body (KS),46,16.0
+Mean shift,Body (KS),47,8.0
+Mean shift,Body (KS),48,7.0
+Mean shift,Body (KS),49,12.0
+Mean shift,Tails (CVaR),0,10.0
+Mean shift,Tails (CVaR),1,15.0
+Mean shift,Tails (CVaR),2,14.0
+Mean shift,Tails (CVaR),3,13.0
+Mean shift,Tails (CVaR),4,9.0
+Mean shift,Tails (CVaR),5,13.0
+Mean shift,Tails (CVaR),6,11.0
+Mean shift,Tails (CVaR),7,10.0
+Mean shift,Tails (CVaR),8,12.0
+Mean shift,Tails (CVaR),9,16.0
+Mean shift,Tails (CVaR),10,10.0
+Mean shift,Tails (CVaR),11,13.0
+Mean shift,Tails (CVaR),12,14.0
+Mean shift,Tails (CVaR),13,14.0
+Mean shift,Tails (CVaR),14,12.0
+Mean shift,Tails (CVaR),15,15.0
+Mean shift,Tails (CVaR),16,10.0
+Mean shift,Tails (CVaR),17,18.0
+Mean shift,Tails (CVaR),18,7.0
+Mean shift,Tails (CVaR),19,10.0
+Mean shift,Tails (CVaR),20,10.0
+Mean shift,Tails (CVaR),21,9.0
+Mean shift,Tails (CVaR),22,15.0
+Mean shift,Tails (CVaR),23,12.0
+Mean shift,Tails (CVaR),24,12.0
+Mean shift,Tails (CVaR),25,12.0
+Mean shift,Tails (CVaR),26,11.0
+Mean shift,Tails (CVaR),27,10.0
+Mean shift,Tails (CVaR),28,11.0
+Mean shift,Tails (CVaR),29,11.0
+Mean shift,Tails (CVaR),30,10.0
+Mean shift,Tails (CVaR),31,10.0
+Mean shift,Tails (CVaR),32,14.0
+Mean shift,Tails (CVaR),33,12.0
+Mean shift,Tails (CVaR),34,14.0
+Mean shift,Tails (CVaR),35,9.0
+Mean shift,Tails (CVaR),36,9.0
+Mean shift,Tails (CVaR),37,9.0
+Mean shift,Tails (CVaR),38,14.0
+Mean shift,Tails (CVaR),39,12.0
+Mean shift,Tails (CVaR),40,13.0
+Mean shift,Tails (CVaR),41,12.0
+Mean shift,Tails (CVaR),42,8.0
+Mean shift,Tails (CVaR),43,9.0
+Mean shift,Tails (CVaR),44,17.0
+Mean shift,Tails (CVaR),45,12.0
+Mean shift,Tails (CVaR),46,14.0
+Mean shift,Tails (CVaR),47,11.0
+Mean shift,Tails (CVaR),48,11.0
+Mean shift,Tails (CVaR),49,16.0
+Mean shift,Structure,0,
+Mean shift,Structure,1,
+Mean shift,Structure,2,
+Mean shift,Structure,3,
+Mean shift,Structure,4,
+Mean shift,Structure,5,
+Mean shift,Structure,6,
+Mean shift,Structure,7,
+Mean shift,Structure,8,
+Mean shift,Structure,9,
+Mean shift,Structure,10,
+Mean shift,Structure,11,
+Mean shift,Structure,12,
+Mean shift,Structure,13,
+Mean shift,Structure,14,
+Mean shift,Structure,15,
+Mean shift,Structure,16,
+Mean shift,Structure,17,
+Mean shift,Structure,18,
+Mean shift,Structure,19,
+Mean shift,Structure,20,
+Mean shift,Structure,21,
+Mean shift,Structure,22,
+Mean shift,Structure,23,
+Mean shift,Structure,24,
+Mean shift,Structure,25,
+Mean shift,Structure,26,
+Mean shift,Structure,27,
+Mean shift,Structure,28,
+Mean shift,Structure,29,
+Mean shift,Structure,30,
+Mean shift,Structure,31,
+Mean shift,Structure,32,
+Mean shift,Structure,33,
+Mean shift,Structure,34,
+Mean shift,Structure,35,
+Mean shift,Structure,36,
+Mean shift,Structure,37,
+Mean shift,Structure,38,
+Mean shift,Structure,39,
+Mean shift,Structure,40,13.0
+Mean shift,Structure,41,
+Mean shift,Structure,42,13.0
+Mean shift,Structure,43,
+Mean shift,Structure,44,
+Mean shift,Structure,45,
+Mean shift,Structure,46,
+Mean shift,Structure,47,
+Mean shift,Structure,48,
+Mean shift,Structure,49,
+Tail shift,Body (KS),0,
+Tail shift,Body (KS),1,
+Tail shift,Body (KS),2,
+Tail shift,Body (KS),3,
+Tail shift,Body (KS),4,
+Tail shift,Body (KS),5,
+Tail shift,Body (KS),6,
+Tail shift,Body (KS),7,
+Tail shift,Body (KS),8,
+Tail shift,Body (KS),9,
+Tail shift,Body (KS),10,
+Tail shift,Body (KS),11,
+Tail shift,Body (KS),12,
+Tail shift,Body (KS),13,
+Tail shift,Body (KS),14,
+Tail shift,Body (KS),15,
+Tail shift,Body (KS),16,
+Tail shift,Body (KS),17,
+Tail shift,Body (KS),18,
+Tail shift,Body (KS),19,
+Tail shift,Body (KS),20,
+Tail shift,Body (KS),21,
+Tail shift,Body (KS),22,
+Tail shift,Body (KS),23,
+Tail shift,Body (KS),24,
+Tail shift,Body (KS),25,
+Tail shift,Body (KS),26,
+Tail shift,Body (KS),27,
+Tail shift,Body (KS),28,
+Tail shift,Body (KS),29,
+Tail shift,Body (KS),30,
+Tail shift,Body (KS),31,
+Tail shift,Body (KS),32,
+Tail shift,Body (KS),33,
+Tail shift,Body (KS),34,
+Tail shift,Body (KS),35,
+Tail shift,Body (KS),36,
+Tail shift,Body (KS),37,
+Tail shift,Body (KS),38,
+Tail shift,Body (KS),39,
+Tail shift,Body (KS),40,
+Tail shift,Body (KS),41,
+Tail shift,Body (KS),42,
+Tail shift,Body (KS),43,
+Tail shift,Body (KS),44,
+Tail shift,Body (KS),45,
+Tail shift,Body (KS),46,
+Tail shift,Body (KS),47,
+Tail shift,Body (KS),48,
+Tail shift,Body (KS),49,
+Tail shift,Tails (CVaR),0,9.0
+Tail shift,Tails (CVaR),1,15.0
+Tail shift,Tails (CVaR),2,14.0
+Tail shift,Tails (CVaR),3,13.0
+Tail shift,Tails (CVaR),4,9.0
+Tail shift,Tails (CVaR),5,13.0
+Tail shift,Tails (CVaR),6,11.0
+Tail shift,Tails (CVaR),7,10.0
+Tail shift,Tails (CVaR),8,11.0
+Tail shift,Tails (CVaR),9,16.0
+Tail shift,Tails (CVaR),10,10.0
+Tail shift,Tails (CVaR),11,13.0
+Tail shift,Tails (CVaR),12,14.0
+Tail shift,Tails (CVaR),13,13.0
+Tail shift,Tails (CVaR),14,12.0
+Tail shift,Tails (CVaR),15,15.0
+Tail shift,Tails (CVaR),16,9.0
+Tail shift,Tails (CVaR),17,18.0
+Tail shift,Tails (CVaR),18,7.0
+Tail shift,Tails (CVaR),19,10.0
+Tail shift,Tails (CVaR),20,10.0
+Tail shift,Tails (CVaR),21,8.0
+Tail shift,Tails (CVaR),22,15.0
+Tail shift,Tails (CVaR),23,13.0
+Tail shift,Tails (CVaR),24,12.0
+Tail shift,Tails (CVaR),25,13.0
+Tail shift,Tails (CVaR),26,12.0
+Tail shift,Tails (CVaR),27,10.0
+Tail shift,Tails (CVaR),28,12.0
+Tail shift,Tails (CVaR),29,11.0
+Tail shift,Tails (CVaR),30,10.0
+Tail shift,Tails (CVaR),31,11.0
+Tail shift,Tails (CVaR),32,14.0
+Tail shift,Tails (CVaR),33,12.0
+Tail shift,Tails (CVaR),34,15.0
+Tail shift,Tails (CVaR),35,9.0
+Tail shift,Tails (CVaR),36,9.0
+Tail shift,Tails (CVaR),37,9.0
+Tail shift,Tails (CVaR),38,14.0
+Tail shift,Tails (CVaR),39,11.0
+Tail shift,Tails (CVaR),40,14.0
+Tail shift,Tails (CVaR),41,12.0
+Tail shift,Tails (CVaR),42,7.0
+Tail shift,Tails (CVaR),43,9.0
+Tail shift,Tails (CVaR),44,17.0
+Tail shift,Tails (CVaR),45,12.0
+Tail shift,Tails (CVaR),46,14.0
+Tail shift,Tails (CVaR),47,11.0
+Tail shift,Tails (CVaR),48,11.0
+Tail shift,Tails (CVaR),49,18.0
+Tail shift,Structure,0,12.0
+Tail shift,Structure,1,14.0
+Tail shift,Structure,2,14.0
+Tail shift,Structure,3,9.0
+Tail shift,Structure,4,10.0
+Tail shift,Structure,5,7.0
+Tail shift,Structure,6,11.0
+Tail shift,Structure,7,11.0
+Tail shift,Structure,8,6.0
+Tail shift,Structure,9,14.0
+Tail shift,Structure,10,14.0
+Tail shift,Structure,11,14.0
+Tail shift,Structure,12,11.0
+Tail shift,Structure,13,7.0
+Tail shift,Structure,14,14.0
+Tail shift,Structure,15,13.0
+Tail shift,Structure,16,9.0
+Tail shift,Structure,17,12.0
+Tail shift,Structure,18,6.0
+Tail shift,Structure,19,7.0
+Tail shift,Structure,20,10.0
+Tail shift,Structure,21,13.0
+Tail shift,Structure,22,17.0
+Tail shift,Structure,23,15.0
+Tail shift,Structure,24,15.0
+Tail shift,Structure,25,8.0
+Tail shift,Structure,26,7.0
+Tail shift,Structure,27,6.0
+Tail shift,Structure,28,12.0
+Tail shift,Structure,29,9.0
+Tail shift,Structure,30,16.0
+Tail shift,Structure,31,13.0
+Tail shift,Structure,32,10.0
+Tail shift,Structure,33,7.0
+Tail shift,Structure,34,8.0
+Tail shift,Structure,35,11.0
+Tail shift,Structure,36,15.0
+Tail shift,Structure,37,14.0
+Tail shift,Structure,38,10.0
+Tail shift,Structure,39,16.0
+Tail shift,Structure,40,7.0
+Tail shift,Structure,41,14.0
+Tail shift,Structure,42,8.0
+Tail shift,Structure,43,13.0
+Tail shift,Structure,44,14.0
+Tail shift,Structure,45,14.0
+Tail shift,Structure,46,6.0
+Tail shift,Structure,47,13.0
+Tail shift,Structure,48,10.0
+Tail shift,Structure,49,13.0
+Correlation shift,Body (KS),0,
+Correlation shift,Body (KS),1,
+Correlation shift,Body (KS),2,
+Correlation shift,Body (KS),3,
+Correlation shift,Body (KS),4,
+Correlation shift,Body (KS),5,
+Correlation shift,Body (KS),6,
+Correlation shift,Body (KS),7,
+Correlation shift,Body (KS),8,
+Correlation shift,Body (KS),9,
+Correlation shift,Body (KS),10,
+Correlation shift,Body (KS),11,
+Correlation shift,Body (KS),12,
+Correlation shift,Body (KS),13,
+Correlation shift,Body (KS),14,
+Correlation shift,Body (KS),15,
+Correlation shift,Body (KS),16,
+Correlation shift,Body (KS),17,
+Correlation shift,Body (KS),18,
+Correlation shift,Body (KS),19,
+Correlation shift,Body (KS),20,
+Correlation shift,Body (KS),21,
+Correlation shift,Body (KS),22,
+Correlation shift,Body (KS),23,
+Correlation shift,Body (KS),24,
+Correlation shift,Body (KS),25,
+Correlation shift,Body (KS),26,
+Correlation shift,Body (KS),27,
+Correlation shift,Body (KS),28,
+Correlation shift,Body (KS),29,
+Correlation shift,Body (KS),30,
+Correlation shift,Body (KS),31,
+Correlation shift,Body (KS),32,
+Correlation shift,Body (KS),33,
+Correlation shift,Body (KS),34,
+Correlation shift,Body (KS),35,
+Correlation shift,Body (KS),36,
+Correlation shift,Body (KS),37,
+Correlation shift,Body (KS),38,
+Correlation shift,Body (KS),39,
+Correlation shift,Body (KS),40,
+Correlation shift,Body (KS),41,
+Correlation shift,Body (KS),42,
+Correlation shift,Body (KS),43,
+Correlation shift,Body (KS),44,
+Correlation shift,Body (KS),45,
+Correlation shift,Body (KS),46,
+Correlation shift,Body (KS),47,
+Correlation shift,Body (KS),48,
+Correlation shift,Body (KS),49,
+Correlation shift,Tails (CVaR),0,
+Correlation shift,Tails (CVaR),1,
+Correlation shift,Tails (CVaR),2,
+Correlation shift,Tails (CVaR),3,
+Correlation shift,Tails (CVaR),4,
+Correlation shift,Tails (CVaR),5,
+Correlation shift,Tails (CVaR),6,
+Correlation shift,Tails (CVaR),7,
+Correlation shift,Tails (CVaR),8,
+Correlation shift,Tails (CVaR),9,
+Correlation shift,Tails (CVaR),10,
+Correlation shift,Tails (CVaR),11,
+Correlation shift,Tails (CVaR),12,
+Correlation shift,Tails (CVaR),13,
+Correlation shift,Tails (CVaR),14,
+Correlation shift,Tails (CVaR),15,
+Correlation shift,Tails (CVaR),16,
+Correlation shift,Tails (CVaR),17,
+Correlation shift,Tails (CVaR),18,
+Correlation shift,Tails (CVaR),19,
+Correlation shift,Tails (CVaR),20,
+Correlation shift,Tails (CVaR),21,
+Correlation shift,Tails (CVaR),22,
+Correlation shift,Tails (CVaR),23,
+Correlation shift,Tails (CVaR),24,
+Correlation shift,Tails (CVaR),25,
+Correlation shift,Tails (CVaR),26,
+Correlation shift,Tails (CVaR),27,
+Correlation shift,Tails (CVaR),28,
+Correlation shift,Tails (CVaR),29,
+Correlation shift,Tails (CVaR),30,
+Correlation shift,Tails (CVaR),31,
+Correlation shift,Tails (CVaR),32,
+Correlation shift,Tails (CVaR),33,
+Correlation shift,Tails (CVaR),34,
+Correlation shift,Tails (CVaR),35,
+Correlation shift,Tails (CVaR),36,
+Correlation shift,Tails (CVaR),37,
+Correlation shift,Tails (CVaR),38,
+Correlation shift,Tails (CVaR),39,
+Correlation shift,Tails (CVaR),40,
+Correlation shift,Tails (CVaR),41,
+Correlation shift,Tails (CVaR),42,
+Correlation shift,Tails (CVaR),43,
+Correlation shift,Tails (CVaR),44,
+Correlation shift,Tails (CVaR),45,
+Correlation shift,Tails (CVaR),46,
+Correlation shift,Tails (CVaR),47,
+Correlation shift,Tails (CVaR),48,
+Correlation shift,Tails (CVaR),49,
+Correlation shift,Structure,0,12.0
+Correlation shift,Structure,1,15.0
+Correlation shift,Structure,2,14.0
+Correlation shift,Structure,3,10.0
+Correlation shift,Structure,4,10.0
+Correlation shift,Structure,5,7.0
+Correlation shift,Structure,6,11.0
+Correlation shift,Structure,7,11.0
+Correlation shift,Structure,8,6.0
+Correlation shift,Structure,9,14.0
+Correlation shift,Structure,10,14.0
+Correlation shift,Structure,11,14.0
+Correlation shift,Structure,12,10.0
+Correlation shift,Structure,13,7.0
+Correlation shift,Structure,14,14.0
+Correlation shift,Structure,15,13.0
+Correlation shift,Structure,16,9.0
+Correlation shift,Structure,17,12.0
+Correlation shift,Structure,18,6.0
+Correlation shift,Structure,19,9.0
+Correlation shift,Structure,20,11.0
+Correlation shift,Structure,21,14.0
+Correlation shift,Structure,22,17.0
+Correlation shift,Structure,23,14.0
+Correlation shift,Structure,24,16.0
+Correlation shift,Structure,25,8.0
+Correlation shift,Structure,26,8.0
+Correlation shift,Structure,27,6.0
+Correlation shift,Structure,28,12.0
+Correlation shift,Structure,29,9.0
+Correlation shift,Structure,30,16.0
+Correlation shift,Structure,31,12.0
+Correlation shift,Structure,32,10.0
+Correlation shift,Structure,33,8.0
+Correlation shift,Structure,34,8.0
+Correlation shift,Structure,35,11.0
+Correlation shift,Structure,36,15.0
+Correlation shift,Structure,37,13.0
+Correlation shift,Structure,38,11.0
+Correlation shift,Structure,39,16.0
+Correlation shift,Structure,40,8.0
+Correlation shift,Structure,41,14.0
+Correlation shift,Structure,42,8.0
+Correlation shift,Structure,43,13.0
+Correlation shift,Structure,44,13.0
+Correlation shift,Structure,45,14.0
+Correlation shift,Structure,46,6.0
+Correlation shift,Structure,47,14.0
+Correlation shift,Structure,48,11.0
+Correlation shift,Structure,49,12.0

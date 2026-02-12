@@ -4,7 +4,8 @@
       "Bash(pip install:*)",
       "Bash(reg query:*)",
       "Bash(cmd /c:*)",
-      "Bash(dir:*)"
+      "Bash(dir:*)",
+      "Bash(D:/envs/mssd/Scripts/pip install:*)"
     ]
   }
 }
