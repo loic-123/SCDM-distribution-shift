@@ -1,0 +1,17 @@
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.2
+pandas>=1.5
+matplotlib>=3.7
+seaborn>=0.12
+tqdm>=4.65
+
+# Optional — for baselines
+# alibi-detect[torch]>=0.11
+# torch>=2.0
+
+# Optional — for real datasets
+# folktables>=0.0.11
+
+# Optional — for experiments
+# jupyter>=1.0
