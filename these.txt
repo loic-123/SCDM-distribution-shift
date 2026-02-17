@@ -1,1 +1,11 @@
+Hello guys! I started reading some papers (you can find them in the drive once it will be synchronized or linked bellow) and I defined more precisely my idea which is the following : 
 Existing distribution shift detectors treat the data distribution as a monolithic object, applying global statistics (MMD, KS) that average signals across the entire distribution and miss localized changes. We propose a multi-scale sequential monitoring framework that decomposes shift detection into three complementary probes — distribution body, tails (via CVaR), and inter-feature correlation structure — each feeding into an anytime-valid sequential test with false alarm control. We show empirically on tabular data that this decomposition detects tail-initiated and structural shifts significantly earlier than global methods, while also providing actionable diagnostics about the nature of the shift.
+
+Here are the papers I think could be interesting:
+https://arxiv.org/abs/1810.11953
+http://www.gatsby.ucl.ac.uk/~gretton/papers/GreBorRasSchetal12.pdf
+https://arxiv.org/abs/2110.06177
+https://arxiv.org/abs/2412.12910
+https://arxiv.org/abs/1101.1407
+
+lmk what u think of this idea

@@ -1,0 +1,801 @@
+method,shift_type,run_id,detection_delay
+Body (KS) alone,Mean,0,16.0
+Body (KS) alone,Mean,1,10.0
+Body (KS) alone,Mean,2,13.0
+Body (KS) alone,Mean,3,10.0
+Body (KS) alone,Mean,4,14.0
+Body (KS) alone,Mean,5,7.0
+Body (KS) alone,Mean,6,9.0
+Body (KS) alone,Mean,7,8.0
+Body (KS) alone,Mean,8,14.0
+Body (KS) alone,Mean,9,11.0
+Body (KS) alone,Mean,10,11.0
+Body (KS) alone,Mean,11,6.0
+Body (KS) alone,Mean,12,11.0
+Body (KS) alone,Mean,13,13.0
+Body (KS) alone,Mean,14,16.0
+Body (KS) alone,Mean,15,13.0
+Body (KS) alone,Mean,16,14.0
+Body (KS) alone,Mean,17,10.0
+Body (KS) alone,Mean,18,11.0
+Body (KS) alone,Mean,19,13.0
+Body (KS) alone,Mean,20,14.0
+Body (KS) alone,Mean,21,9.0
+Body (KS) alone,Mean,22,13.0
+Body (KS) alone,Mean,23,14.0
+Body (KS) alone,Mean,24,7.0
+Body (KS) alone,Mean,25,10.0
+Body (KS) alone,Mean,26,16.0
+Body (KS) alone,Mean,27,13.0
+Body (KS) alone,Mean,28,9.0
+Body (KS) alone,Mean,29,14.0
+Body (KS) alone,Mean,30,14.0
+Body (KS) alone,Mean,31,8.0
+Body (KS) alone,Mean,32,11.0
+Body (KS) alone,Mean,33,16.0
+Body (KS) alone,Mean,34,11.0
+Body (KS) alone,Mean,35,15.0
+Body (KS) alone,Mean,36,12.0
+Body (KS) alone,Mean,37,11.0
+Body (KS) alone,Mean,38,10.0
+Body (KS) alone,Mean,39,10.0
+Body (KS) alone,Mean,40,10.0
+Body (KS) alone,Mean,41,13.0
+Body (KS) alone,Mean,42,10.0
+Body (KS) alone,Mean,43,12.0
+Body (KS) alone,Mean,44,13.0
+Body (KS) alone,Mean,45,12.0
+Body (KS) alone,Mean,46,11.0
+Body (KS) alone,Mean,47,14.0
+Body (KS) alone,Mean,48,11.0
+Body (KS) alone,Mean,49,11.0
+Body (KS) alone,Tail,0,
+Body (KS) alone,Tail,1,21.0
+Body (KS) alone,Tail,2,
+Body (KS) alone,Tail,3,
+Body (KS) alone,Tail,4,
+Body (KS) alone,Tail,5,
+Body (KS) alone,Tail,6,
+Body (KS) alone,Tail,7,
+Body (KS) alone,Tail,8,
+Body (KS) alone,Tail,9,
+Body (KS) alone,Tail,10,
+Body (KS) alone,Tail,11,10.0
+Body (KS) alone,Tail,12,
+Body (KS) alone,Tail,13,
+Body (KS) alone,Tail,14,
+Body (KS) alone,Tail,15,
+Body (KS) alone,Tail,16,
+Body (KS) alone,Tail,17,
+Body (KS) alone,Tail,18,
+Body (KS) alone,Tail,19,
+Body (KS) alone,Tail,20,
+Body (KS) alone,Tail,21,
+Body (KS) alone,Tail,22,
+Body (KS) alone,Tail,23,
+Body (KS) alone,Tail,24,
+Body (KS) alone,Tail,25,
+Body (KS) alone,Tail,26,
+Body (KS) alone,Tail,27,
+Body (KS) alone,Tail,28,
+Body (KS) alone,Tail,29,
+Body (KS) alone,Tail,30,
+Body (KS) alone,Tail,31,
+Body (KS) alone,Tail,32,
+Body (KS) alone,Tail,33,
+Body (KS) alone,Tail,34,
+Body (KS) alone,Tail,35,
+Body (KS) alone,Tail,36,
+Body (KS) alone,Tail,37,
+Body (KS) alone,Tail,38,
+Body (KS) alone,Tail,39,
+Body (KS) alone,Tail,40,
+Body (KS) alone,Tail,41,
+Body (KS) alone,Tail,42,
+Body (KS) alone,Tail,43,26.0
+Body (KS) alone,Tail,44,
+Body (KS) alone,Tail,45,
+Body (KS) alone,Tail,46,
+Body (KS) alone,Tail,47,
+Body (KS) alone,Tail,48,
+Body (KS) alone,Tail,49,
+Body (KS) alone,Correlation,0,
+Body (KS) alone,Correlation,1,
+Body (KS) alone,Correlation,2,
+Body (KS) alone,Correlation,3,
+Body (KS) alone,Correlation,4,
+Body (KS) alone,Correlation,5,
+Body (KS) alone,Correlation,6,
+Body (KS) alone,Correlation,7,
+Body (KS) alone,Correlation,8,
+Body (KS) alone,Correlation,9,
+Body (KS) alone,Correlation,10,
+Body (KS) alone,Correlation,11,
+Body (KS) alone,Correlation,12,
+Body (KS) alone,Correlation,13,
+Body (KS) alone,Correlation,14,
+Body (KS) alone,Correlation,15,
+Body (KS) alone,Correlation,16,
+Body (KS) alone,Correlation,17,
+Body (KS) alone,Correlation,18,
+Body (KS) alone,Correlation,19,
+Body (KS) alone,Correlation,20,
+Body (KS) alone,Correlation,21,
+Body (KS) alone,Correlation,22,
+Body (KS) alone,Correlation,23,
+Body (KS) alone,Correlation,24,
+Body (KS) alone,Correlation,25,
+Body (KS) alone,Correlation,26,
+Body (KS) alone,Correlation,27,
+Body (KS) alone,Correlation,28,
+Body (KS) alone,Correlation,29,
+Body (KS) alone,Correlation,30,
+Body (KS) alone,Correlation,31,
+Body (KS) alone,Correlation,32,
+Body (KS) alone,Correlation,33,
+Body (KS) alone,Correlation,34,
+Body (KS) alone,Correlation,35,
+Body (KS) alone,Correlation,36,
+Body (KS) alone,Correlation,37,
+Body (KS) alone,Correlation,38,
+Body (KS) alone,Correlation,39,
+Body (KS) alone,Correlation,40,
+Body (KS) alone,Correlation,41,
+Body (KS) alone,Correlation,42,
+Body (KS) alone,Correlation,43,
+Body (KS) alone,Correlation,44,
+Body (KS) alone,Correlation,45,
+Body (KS) alone,Correlation,46,
+Body (KS) alone,Correlation,47,
+Body (KS) alone,Correlation,48,
+Body (KS) alone,Correlation,49,
+Body (KS) alone,Mixed,0,17.0
+Body (KS) alone,Mixed,1,9.0
+Body (KS) alone,Mixed,2,13.0
+Body (KS) alone,Mixed,3,10.0
+Body (KS) alone,Mixed,4,14.0
+Body (KS) alone,Mixed,5,7.0
+Body (KS) alone,Mixed,6,9.0
+Body (KS) alone,Mixed,7,8.0
+Body (KS) alone,Mixed,8,14.0
+Body (KS) alone,Mixed,9,11.0
+Body (KS) alone,Mixed,10,11.0
+Body (KS) alone,Mixed,11,6.0
+Body (KS) alone,Mixed,12,11.0
+Body (KS) alone,Mixed,13,13.0
+Body (KS) alone,Mixed,14,16.0
+Body (KS) alone,Mixed,15,13.0
+Body (KS) alone,Mixed,16,14.0
+Body (KS) alone,Mixed,17,10.0
+Body (KS) alone,Mixed,18,11.0
+Body (KS) alone,Mixed,19,13.0
+Body (KS) alone,Mixed,20,17.0
+Body (KS) alone,Mixed,21,9.0
+Body (KS) alone,Mixed,22,13.0
+Body (KS) alone,Mixed,23,16.0
+Body (KS) alone,Mixed,24,8.0
+Body (KS) alone,Mixed,25,11.0
+Body (KS) alone,Mixed,26,16.0
+Body (KS) alone,Mixed,27,13.0
+Body (KS) alone,Mixed,28,10.0
+Body (KS) alone,Mixed,29,14.0
+Body (KS) alone,Mixed,30,14.0
+Body (KS) alone,Mixed,31,9.0
+Body (KS) alone,Mixed,32,10.0
+Body (KS) alone,Mixed,33,16.0
+Body (KS) alone,Mixed,34,11.0
+Body (KS) alone,Mixed,35,15.0
+Body (KS) alone,Mixed,36,12.0
+Body (KS) alone,Mixed,37,14.0
+Body (KS) alone,Mixed,38,12.0
+Body (KS) alone,Mixed,39,10.0
+Body (KS) alone,Mixed,40,10.0
+Body (KS) alone,Mixed,41,15.0
+Body (KS) alone,Mixed,42,10.0
+Body (KS) alone,Mixed,43,12.0
+Body (KS) alone,Mixed,44,14.0
+Body (KS) alone,Mixed,45,13.0
+Body (KS) alone,Mixed,46,13.0
+Body (KS) alone,Mixed,47,13.0
+Body (KS) alone,Mixed,48,12.0
+Body (KS) alone,Mixed,49,12.0
+Tails (CVaR) alone,Mean,0,11.0
+Tails (CVaR) alone,Mean,1,9.0
+Tails (CVaR) alone,Mean,2,17.0
+Tails (CVaR) alone,Mean,3,12.0
+Tails (CVaR) alone,Mean,4,10.0
+Tails (CVaR) alone,Mean,5,10.0
+Tails (CVaR) alone,Mean,6,7.0
+Tails (CVaR) alone,Mean,7,12.0
+Tails (CVaR) alone,Mean,8,12.0
+Tails (CVaR) alone,Mean,9,16.0
+Tails (CVaR) alone,Mean,10,9.0
+Tails (CVaR) alone,Mean,11,14.0
+Tails (CVaR) alone,Mean,12,14.0
+Tails (CVaR) alone,Mean,13,11.0
+Tails (CVaR) alone,Mean,14,18.0
+Tails (CVaR) alone,Mean,15,14.0
+Tails (CVaR) alone,Mean,16,9.0
+Tails (CVaR) alone,Mean,17,10.0
+Tails (CVaR) alone,Mean,18,11.0
+Tails (CVaR) alone,Mean,19,13.0
+Tails (CVaR) alone,Mean,20,13.0
+Tails (CVaR) alone,Mean,21,11.0
+Tails (CVaR) alone,Mean,22,11.0
+Tails (CVaR) alone,Mean,23,9.0
+Tails (CVaR) alone,Mean,24,12.0
+Tails (CVaR) alone,Mean,25,10.0
+Tails (CVaR) alone,Mean,26,10.0
+Tails (CVaR) alone,Mean,27,14.0
+Tails (CVaR) alone,Mean,28,11.0
+Tails (CVaR) alone,Mean,29,11.0
+Tails (CVaR) alone,Mean,30,12.0
+Tails (CVaR) alone,Mean,31,12.0
+Tails (CVaR) alone,Mean,32,12.0
+Tails (CVaR) alone,Mean,33,12.0
+Tails (CVaR) alone,Mean,34,13.0
+Tails (CVaR) alone,Mean,35,11.0
+Tails (CVaR) alone,Mean,36,13.0
+Tails (CVaR) alone,Mean,37,12.0
+Tails (CVaR) alone,Mean,38,11.0
+Tails (CVaR) alone,Mean,39,12.0
+Tails (CVaR) alone,Mean,40,12.0
+Tails (CVaR) alone,Mean,41,10.0
+Tails (CVaR) alone,Mean,42,8.0
+Tails (CVaR) alone,Mean,43,11.0
+Tails (CVaR) alone,Mean,44,16.0
+Tails (CVaR) alone,Mean,45,11.0
+Tails (CVaR) alone,Mean,46,13.0
+Tails (CVaR) alone,Mean,47,15.0
+Tails (CVaR) alone,Mean,48,9.0
+Tails (CVaR) alone,Mean,49,7.0
+Tails (CVaR) alone,Tail,0,12.0
+Tails (CVaR) alone,Tail,1,9.0
+Tails (CVaR) alone,Tail,2,17.0
+Tails (CVaR) alone,Tail,3,12.0
+Tails (CVaR) alone,Tail,4,11.0
+Tails (CVaR) alone,Tail,5,10.0
+Tails (CVaR) alone,Tail,6,7.0
+Tails (CVaR) alone,Tail,7,13.0
+Tails (CVaR) alone,Tail,8,11.0
+Tails (CVaR) alone,Tail,9,16.0
+Tails (CVaR) alone,Tail,10,10.0
+Tails (CVaR) alone,Tail,11,13.0
+Tails (CVaR) alone,Tail,12,14.0
+Tails (CVaR) alone,Tail,13,11.0
+Tails (CVaR) alone,Tail,14,19.0
+Tails (CVaR) alone,Tail,15,13.0
+Tails (CVaR) alone,Tail,16,9.0
+Tails (CVaR) alone,Tail,17,10.0
+Tails (CVaR) alone,Tail,18,11.0
+Tails (CVaR) alone,Tail,19,14.0
+Tails (CVaR) alone,Tail,20,12.0
+Tails (CVaR) alone,Tail,21,12.0
+Tails (CVaR) alone,Tail,22,11.0
+Tails (CVaR) alone,Tail,23,9.0
+Tails (CVaR) alone,Tail,24,14.0
+Tails (CVaR) alone,Tail,25,10.0
+Tails (CVaR) alone,Tail,26,10.0
+Tails (CVaR) alone,Tail,27,15.0
+Tails (CVaR) alone,Tail,28,11.0
+Tails (CVaR) alone,Tail,29,10.0
+Tails (CVaR) alone,Tail,30,12.0
+Tails (CVaR) alone,Tail,31,12.0
+Tails (CVaR) alone,Tail,32,11.0
+Tails (CVaR) alone,Tail,33,12.0
+Tails (CVaR) alone,Tail,34,13.0
+Tails (CVaR) alone,Tail,35,11.0
+Tails (CVaR) alone,Tail,36,12.0
+Tails (CVaR) alone,Tail,37,11.0
+Tails (CVaR) alone,Tail,38,12.0
+Tails (CVaR) alone,Tail,39,12.0
+Tails (CVaR) alone,Tail,40,12.0
+Tails (CVaR) alone,Tail,41,10.0
+Tails (CVaR) alone,Tail,42,7.0
+Tails (CVaR) alone,Tail,43,11.0
+Tails (CVaR) alone,Tail,44,16.0
+Tails (CVaR) alone,Tail,45,12.0
+Tails (CVaR) alone,Tail,46,12.0
+Tails (CVaR) alone,Tail,47,16.0
+Tails (CVaR) alone,Tail,48,9.0
+Tails (CVaR) alone,Tail,49,6.0
+Tails (CVaR) alone,Correlation,0,
+Tails (CVaR) alone,Correlation,1,
+Tails (CVaR) alone,Correlation,2,
+Tails (CVaR) alone,Correlation,3,
+Tails (CVaR) alone,Correlation,4,
+Tails (CVaR) alone,Correlation,5,
+Tails (CVaR) alone,Correlation,6,
+Tails (CVaR) alone,Correlation,7,
+Tails (CVaR) alone,Correlation,8,
+Tails (CVaR) alone,Correlation,9,
+Tails (CVaR) alone,Correlation,10,
+Tails (CVaR) alone,Correlation,11,
+Tails (CVaR) alone,Correlation,12,
+Tails (CVaR) alone,Correlation,13,
+Tails (CVaR) alone,Correlation,14,
+Tails (CVaR) alone,Correlation,15,
+Tails (CVaR) alone,Correlation,16,
+Tails (CVaR) alone,Correlation,17,
+Tails (CVaR) alone,Correlation,18,
+Tails (CVaR) alone,Correlation,19,
+Tails (CVaR) alone,Correlation,20,
+Tails (CVaR) alone,Correlation,21,
+Tails (CVaR) alone,Correlation,22,
+Tails (CVaR) alone,Correlation,23,
+Tails (CVaR) alone,Correlation,24,
+Tails (CVaR) alone,Correlation,25,
+Tails (CVaR) alone,Correlation,26,
+Tails (CVaR) alone,Correlation,27,
+Tails (CVaR) alone,Correlation,28,
+Tails (CVaR) alone,Correlation,29,
+Tails (CVaR) alone,Correlation,30,
+Tails (CVaR) alone,Correlation,31,
+Tails (CVaR) alone,Correlation,32,
+Tails (CVaR) alone,Correlation,33,
+Tails (CVaR) alone,Correlation,34,
+Tails (CVaR) alone,Correlation,35,
+Tails (CVaR) alone,Correlation,36,
+Tails (CVaR) alone,Correlation,37,
+Tails (CVaR) alone,Correlation,38,
+Tails (CVaR) alone,Correlation,39,
+Tails (CVaR) alone,Correlation,40,
+Tails (CVaR) alone,Correlation,41,
+Tails (CVaR) alone,Correlation,42,
+Tails (CVaR) alone,Correlation,43,
+Tails (CVaR) alone,Correlation,44,
+Tails (CVaR) alone,Correlation,45,
+Tails (CVaR) alone,Correlation,46,
+Tails (CVaR) alone,Correlation,47,
+Tails (CVaR) alone,Correlation,48,
+Tails (CVaR) alone,Correlation,49,
+Tails (CVaR) alone,Mixed,0,11.0
+Tails (CVaR) alone,Mixed,1,10.0
+Tails (CVaR) alone,Mixed,2,17.0
+Tails (CVaR) alone,Mixed,3,12.0
+Tails (CVaR) alone,Mixed,4,11.0
+Tails (CVaR) alone,Mixed,5,12.0
+Tails (CVaR) alone,Mixed,6,8.0
+Tails (CVaR) alone,Mixed,7,13.0
+Tails (CVaR) alone,Mixed,8,12.0
+Tails (CVaR) alone,Mixed,9,16.0
+Tails (CVaR) alone,Mixed,10,9.0
+Tails (CVaR) alone,Mixed,11,15.0
+Tails (CVaR) alone,Mixed,12,14.0
+Tails (CVaR) alone,Mixed,13,12.0
+Tails (CVaR) alone,Mixed,14,18.0
+Tails (CVaR) alone,Mixed,15,14.0
+Tails (CVaR) alone,Mixed,16,9.0
+Tails (CVaR) alone,Mixed,17,10.0
+Tails (CVaR) alone,Mixed,18,11.0
+Tails (CVaR) alone,Mixed,19,13.0
+Tails (CVaR) alone,Mixed,20,14.0
+Tails (CVaR) alone,Mixed,21,11.0
+Tails (CVaR) alone,Mixed,22,11.0
+Tails (CVaR) alone,Mixed,23,10.0
+Tails (CVaR) alone,Mixed,24,14.0
+Tails (CVaR) alone,Mixed,25,10.0
+Tails (CVaR) alone,Mixed,26,10.0
+Tails (CVaR) alone,Mixed,27,15.0
+Tails (CVaR) alone,Mixed,28,11.0
+Tails (CVaR) alone,Mixed,29,11.0
+Tails (CVaR) alone,Mixed,30,12.0
+Tails (CVaR) alone,Mixed,31,13.0
+Tails (CVaR) alone,Mixed,32,12.0
+Tails (CVaR) alone,Mixed,33,13.0
+Tails (CVaR) alone,Mixed,34,15.0
+Tails (CVaR) alone,Mixed,35,12.0
+Tails (CVaR) alone,Mixed,36,12.0
+Tails (CVaR) alone,Mixed,37,12.0
+Tails (CVaR) alone,Mixed,38,12.0
+Tails (CVaR) alone,Mixed,39,12.0
+Tails (CVaR) alone,Mixed,40,12.0
+Tails (CVaR) alone,Mixed,41,11.0
+Tails (CVaR) alone,Mixed,42,7.0
+Tails (CVaR) alone,Mixed,43,12.0
+Tails (CVaR) alone,Mixed,44,16.0
+Tails (CVaR) alone,Mixed,45,11.0
+Tails (CVaR) alone,Mixed,46,12.0
+Tails (CVaR) alone,Mixed,47,16.0
+Tails (CVaR) alone,Mixed,48,10.0
+Tails (CVaR) alone,Mixed,49,6.0
+Structure alone,Mean,0,
+Structure alone,Mean,1,8.0
+Structure alone,Mean,2,
+Structure alone,Mean,3,
+Structure alone,Mean,4,
+Structure alone,Mean,5,
+Structure alone,Mean,6,
+Structure alone,Mean,7,
+Structure alone,Mean,8,
+Structure alone,Mean,9,
+Structure alone,Mean,10,
+Structure alone,Mean,11,
+Structure alone,Mean,12,
+Structure alone,Mean,13,
+Structure alone,Mean,14,
+Structure alone,Mean,15,
+Structure alone,Mean,16,
+Structure alone,Mean,17,
+Structure alone,Mean,18,
+Structure alone,Mean,19,
+Structure alone,Mean,20,
+Structure alone,Mean,21,
+Structure alone,Mean,22,17.0
+Structure alone,Mean,23,
+Structure alone,Mean,24,
+Structure alone,Mean,25,
+Structure alone,Mean,26,
+Structure alone,Mean,27,
+Structure alone,Mean,28,
+Structure alone,Mean,29,
+Structure alone,Mean,30,
+Structure alone,Mean,31,
+Structure alone,Mean,32,
+Structure alone,Mean,33,
+Structure alone,Mean,34,
+Structure alone,Mean,35,
+Structure alone,Mean,36,
+Structure alone,Mean,37,
+Structure alone,Mean,38,
+Structure alone,Mean,39,
+Structure alone,Mean,40,
+Structure alone,Mean,41,
+Structure alone,Mean,42,
+Structure alone,Mean,43,
+Structure alone,Mean,44,
+Structure alone,Mean,45,
+Structure alone,Mean,46,
+Structure alone,Mean,47,
+Structure alone,Mean,48,
+Structure alone,Mean,49,
+Structure alone,Tail,0,10.0
+Structure alone,Tail,1,5.0
+Structure alone,Tail,2,8.0
+Structure alone,Tail,3,13.0
+Structure alone,Tail,4,13.0
+Structure alone,Tail,5,8.0
+Structure alone,Tail,6,12.0
+Structure alone,Tail,7,10.0
+Structure alone,Tail,8,9.0
+Structure alone,Tail,9,9.0
+Structure alone,Tail,10,10.0
+Structure alone,Tail,11,9.0
+Structure alone,Tail,12,11.0
+Structure alone,Tail,13,10.0
+Structure alone,Tail,14,12.0
+Structure alone,Tail,15,9.0
+Structure alone,Tail,16,14.0
+Structure alone,Tail,17,15.0
+Structure alone,Tail,18,15.0
+Structure alone,Tail,19,12.0
+Structure alone,Tail,20,9.0
+Structure alone,Tail,21,9.0
+Structure alone,Tail,22,8.0
+Structure alone,Tail,23,15.0
+Structure alone,Tail,24,7.0
+Structure alone,Tail,25,12.0
+Structure alone,Tail,26,16.0
+Structure alone,Tail,27,15.0
+Structure alone,Tail,28,12.0
+Structure alone,Tail,29,8.0
+Structure alone,Tail,30,16.0
+Structure alone,Tail,31,12.0
+Structure alone,Tail,32,7.0
+Structure alone,Tail,33,7.0
+Structure alone,Tail,34,13.0
+Structure alone,Tail,35,12.0
+Structure alone,Tail,36,9.0
+Structure alone,Tail,37,9.0
+Structure alone,Tail,38,14.0
+Structure alone,Tail,39,8.0
+Structure alone,Tail,40,16.0
+Structure alone,Tail,41,13.0
+Structure alone,Tail,42,9.0
+Structure alone,Tail,43,11.0
+Structure alone,Tail,44,11.0
+Structure alone,Tail,45,9.0
+Structure alone,Tail,46,15.0
+Structure alone,Tail,47,13.0
+Structure alone,Tail,48,8.0
+Structure alone,Tail,49,9.0
+Structure alone,Correlation,0,9.0
+Structure alone,Correlation,1,5.0
+Structure alone,Correlation,2,9.0
+Structure alone,Correlation,3,13.0
+Structure alone,Correlation,4,13.0
+Structure alone,Correlation,5,8.0
+Structure alone,Correlation,6,12.0
+Structure alone,Correlation,7,10.0
+Structure alone,Correlation,8,9.0
+Structure alone,Correlation,9,9.0
+Structure alone,Correlation,10,10.0
+Structure alone,Correlation,11,9.0
+Structure alone,Correlation,12,11.0
+Structure alone,Correlation,13,10.0
+Structure alone,Correlation,14,11.0
+Structure alone,Correlation,15,9.0
+Structure alone,Correlation,16,14.0
+Structure alone,Correlation,17,14.0
+Structure alone,Correlation,18,15.0
+Structure alone,Correlation,19,13.0
+Structure alone,Correlation,20,9.0
+Structure alone,Correlation,21,10.0
+Structure alone,Correlation,22,8.0
+Structure alone,Correlation,23,13.0
+Structure alone,Correlation,24,6.0
+Structure alone,Correlation,25,12.0
+Structure alone,Correlation,26,16.0
+Structure alone,Correlation,27,15.0
+Structure alone,Correlation,28,12.0
+Structure alone,Correlation,29,8.0
+Structure alone,Correlation,30,16.0
+Structure alone,Correlation,31,13.0
+Structure alone,Correlation,32,7.0
+Structure alone,Correlation,33,7.0
+Structure alone,Correlation,34,13.0
+Structure alone,Correlation,35,13.0
+Structure alone,Correlation,36,9.0
+Structure alone,Correlation,37,9.0
+Structure alone,Correlation,38,14.0
+Structure alone,Correlation,39,10.0
+Structure alone,Correlation,40,16.0
+Structure alone,Correlation,41,15.0
+Structure alone,Correlation,42,8.0
+Structure alone,Correlation,43,12.0
+Structure alone,Correlation,44,11.0
+Structure alone,Correlation,45,8.0
+Structure alone,Correlation,46,16.0
+Structure alone,Correlation,47,12.0
+Structure alone,Correlation,48,8.0
+Structure alone,Correlation,49,9.0
+Structure alone,Mixed,0,11.0
+Structure alone,Mixed,1,5.0
+Structure alone,Mixed,2,8.0
+Structure alone,Mixed,3,13.0
+Structure alone,Mixed,4,13.0
+Structure alone,Mixed,5,9.0
+Structure alone,Mixed,6,12.0
+Structure alone,Mixed,7,10.0
+Structure alone,Mixed,8,11.0
+Structure alone,Mixed,9,9.0
+Structure alone,Mixed,10,11.0
+Structure alone,Mixed,11,9.0
+Structure alone,Mixed,12,11.0
+Structure alone,Mixed,13,11.0
+Structure alone,Mixed,14,11.0
+Structure alone,Mixed,15,9.0
+Structure alone,Mixed,16,14.0
+Structure alone,Mixed,17,15.0
+Structure alone,Mixed,18,16.0
+Structure alone,Mixed,19,12.0
+Structure alone,Mixed,20,10.0
+Structure alone,Mixed,21,9.0
+Structure alone,Mixed,22,8.0
+Structure alone,Mixed,23,15.0
+Structure alone,Mixed,24,7.0
+Structure alone,Mixed,25,12.0
+Structure alone,Mixed,26,16.0
+Structure alone,Mixed,27,15.0
+Structure alone,Mixed,28,13.0
+Structure alone,Mixed,29,8.0
+Structure alone,Mixed,30,17.0
+Structure alone,Mixed,31,13.0
+Structure alone,Mixed,32,7.0
+Structure alone,Mixed,33,7.0
+Structure alone,Mixed,34,14.0
+Structure alone,Mixed,35,12.0
+Structure alone,Mixed,36,9.0
+Structure alone,Mixed,37,9.0
+Structure alone,Mixed,38,14.0
+Structure alone,Mixed,39,9.0
+Structure alone,Mixed,40,16.0
+Structure alone,Mixed,41,13.0
+Structure alone,Mixed,42,9.0
+Structure alone,Mixed,43,13.0
+Structure alone,Mixed,44,11.0
+Structure alone,Mixed,45,9.0
+Structure alone,Mixed,46,16.0
+Structure alone,Mixed,47,13.0
+Structure alone,Mixed,48,10.0
+Structure alone,Mixed,49,9.0
+MSSD Combined,Mean,0,19.0
+MSSD Combined,Mean,1,9.0
+MSSD Combined,Mean,2,19.0
+MSSD Combined,Mean,3,16.0
+MSSD Combined,Mean,4,19.0
+MSSD Combined,Mean,5,12.0
+MSSD Combined,Mean,6,14.0
+MSSD Combined,Mean,7,14.0
+MSSD Combined,Mean,8,15.0
+MSSD Combined,Mean,9,19.0
+MSSD Combined,Mean,10,15.0
+MSSD Combined,Mean,11,15.0
+MSSD Combined,Mean,12,14.0
+MSSD Combined,Mean,13,16.0
+MSSD Combined,Mean,14,22.0
+MSSD Combined,Mean,15,15.0
+MSSD Combined,Mean,16,21.0
+MSSD Combined,Mean,17,18.0
+MSSD Combined,Mean,18,19.0
+MSSD Combined,Mean,19,19.0
+MSSD Combined,Mean,20,19.0
+MSSD Combined,Mean,21,14.0
+MSSD Combined,Mean,22,12.0
+MSSD Combined,Mean,23,17.0
+MSSD Combined,Mean,24,13.0
+MSSD Combined,Mean,25,15.0
+MSSD Combined,Mean,26,20.0
+MSSD Combined,Mean,27,23.0
+MSSD Combined,Mean,28,17.0
+MSSD Combined,Mean,29,14.0
+MSSD Combined,Mean,30,24.0
+MSSD Combined,Mean,31,15.0
+MSSD Combined,Mean,32,17.0
+MSSD Combined,Mean,33,15.0
+MSSD Combined,Mean,34,18.0
+MSSD Combined,Mean,35,18.0
+MSSD Combined,Mean,36,19.0
+MSSD Combined,Mean,37,15.0
+MSSD Combined,Mean,38,16.0
+MSSD Combined,Mean,39,14.0
+MSSD Combined,Mean,40,17.0
+MSSD Combined,Mean,41,21.0
+MSSD Combined,Mean,42,10.0
+MSSD Combined,Mean,43,15.0
+MSSD Combined,Mean,44,21.0
+MSSD Combined,Mean,45,15.0
+MSSD Combined,Mean,46,20.0
+MSSD Combined,Mean,47,22.0
+MSSD Combined,Mean,48,13.0
+MSSD Combined,Mean,49,15.0
+MSSD Combined,Tail,0,19.0
+MSSD Combined,Tail,1,10.0
+MSSD Combined,Tail,2,21.0
+MSSD Combined,Tail,3,17.0
+MSSD Combined,Tail,4,19.0
+MSSD Combined,Tail,5,12.0
+MSSD Combined,Tail,6,14.0
+MSSD Combined,Tail,7,17.0
+MSSD Combined,Tail,8,20.0
+MSSD Combined,Tail,9,18.0
+MSSD Combined,Tail,10,13.0
+MSSD Combined,Tail,11,10.0
+MSSD Combined,Tail,12,19.0
+MSSD Combined,Tail,13,18.0
+MSSD Combined,Tail,14,19.0
+MSSD Combined,Tail,15,19.0
+MSSD Combined,Tail,16,19.0
+MSSD Combined,Tail,17,16.0
+MSSD Combined,Tail,18,17.0
+MSSD Combined,Tail,19,18.0
+MSSD Combined,Tail,20,19.0
+MSSD Combined,Tail,21,15.0
+MSSD Combined,Tail,22,15.0
+MSSD Combined,Tail,23,19.0
+MSSD Combined,Tail,24,16.0
+MSSD Combined,Tail,25,17.0
+MSSD Combined,Tail,26,23.0
+MSSD Combined,Tail,27,20.0
+MSSD Combined,Tail,28,19.0
+MSSD Combined,Tail,29,18.0
+MSSD Combined,Tail,30,19.0
+MSSD Combined,Tail,31,16.0
+MSSD Combined,Tail,32,12.0
+MSSD Combined,Tail,33,18.0
+MSSD Combined,Tail,34,23.0
+MSSD Combined,Tail,35,20.0
+MSSD Combined,Tail,36,18.0
+MSSD Combined,Tail,37,13.0
+MSSD Combined,Tail,38,22.0
+MSSD Combined,Tail,39,16.0
+MSSD Combined,Tail,40,20.0
+MSSD Combined,Tail,41,18.0
+MSSD Combined,Tail,42,13.0
+MSSD Combined,Tail,43,15.0
+MSSD Combined,Tail,44,20.0
+MSSD Combined,Tail,45,16.0
+MSSD Combined,Tail,46,19.0
+MSSD Combined,Tail,47,23.0
+MSSD Combined,Tail,48,15.0
+MSSD Combined,Tail,49,14.0
+MSSD Combined,Correlation,0,
+MSSD Combined,Correlation,1,22.0
+MSSD Combined,Correlation,2,
+MSSD Combined,Correlation,3,
+MSSD Combined,Correlation,4,
+MSSD Combined,Correlation,5,
+MSSD Combined,Correlation,6,
+MSSD Combined,Correlation,7,
+MSSD Combined,Correlation,8,
+MSSD Combined,Correlation,9,
+MSSD Combined,Correlation,10,
+MSSD Combined,Correlation,11,
+MSSD Combined,Correlation,12,
+MSSD Combined,Correlation,13,
+MSSD Combined,Correlation,14,
+MSSD Combined,Correlation,15,
+MSSD Combined,Correlation,16,
+MSSD Combined,Correlation,17,
+MSSD Combined,Correlation,18,
+MSSD Combined,Correlation,19,
+MSSD Combined,Correlation,20,
+MSSD Combined,Correlation,21,
+MSSD Combined,Correlation,22,
+MSSD Combined,Correlation,23,
+MSSD Combined,Correlation,24,
+MSSD Combined,Correlation,25,
+MSSD Combined,Correlation,26,
+MSSD Combined,Correlation,27,
+MSSD Combined,Correlation,28,
+MSSD Combined,Correlation,29,
+MSSD Combined,Correlation,30,
+MSSD Combined,Correlation,31,
+MSSD Combined,Correlation,32,
+MSSD Combined,Correlation,33,
+MSSD Combined,Correlation,34,
+MSSD Combined,Correlation,35,
+MSSD Combined,Correlation,36,
+MSSD Combined,Correlation,37,
+MSSD Combined,Correlation,38,
+MSSD Combined,Correlation,39,
+MSSD Combined,Correlation,40,
+MSSD Combined,Correlation,41,
+MSSD Combined,Correlation,42,26.0
+MSSD Combined,Correlation,43,
+MSSD Combined,Correlation,44,
+MSSD Combined,Correlation,45,
+MSSD Combined,Correlation,46,
+MSSD Combined,Correlation,47,
+MSSD Combined,Correlation,48,
+MSSD Combined,Correlation,49,
+MSSD Combined,Mixed,0,13.0
+MSSD Combined,Mixed,1,8.0
+MSSD Combined,Mixed,2,13.0
+MSSD Combined,Mixed,3,11.0
+MSSD Combined,Mixed,4,12.0
+MSSD Combined,Mixed,5,9.0
+MSSD Combined,Mixed,6,9.0
+MSSD Combined,Mixed,7,10.0
+MSSD Combined,Mixed,8,13.0
+MSSD Combined,Mixed,9,12.0
+MSSD Combined,Mixed,10,10.0
+MSSD Combined,Mixed,11,10.0
+MSSD Combined,Mixed,12,12.0
+MSSD Combined,Mixed,13,12.0
+MSSD Combined,Mixed,14,15.0
+MSSD Combined,Mixed,15,11.0
+MSSD Combined,Mixed,16,12.0
+MSSD Combined,Mixed,17,12.0
+MSSD Combined,Mixed,18,12.0
+MSSD Combined,Mixed,19,13.0
+MSSD Combined,Mixed,20,13.0
+MSSD Combined,Mixed,21,10.0
+MSSD Combined,Mixed,22,10.0
+MSSD Combined,Mixed,23,13.0
+MSSD Combined,Mixed,24,9.0
+MSSD Combined,Mixed,25,11.0
+MSSD Combined,Mixed,26,14.0
+MSSD Combined,Mixed,27,14.0
+MSSD Combined,Mixed,28,11.0
+MSSD Combined,Mixed,29,11.0
+MSSD Combined,Mixed,30,14.0
+MSSD Combined,Mixed,31,11.0
+MSSD Combined,Mixed,32,9.0
+MSSD Combined,Mixed,33,12.0
+MSSD Combined,Mixed,34,13.0
+MSSD Combined,Mixed,35,13.0
+MSSD Combined,Mixed,36,11.0
+MSSD Combined,Mixed,37,11.0
+MSSD Combined,Mixed,38,12.0
+MSSD Combined,Mixed,39,10.0
+MSSD Combined,Mixed,40,13.0
+MSSD Combined,Mixed,41,13.0
+MSSD Combined,Mixed,42,9.0
+MSSD Combined,Mixed,43,12.0
+MSSD Combined,Mixed,44,14.0
+MSSD Combined,Mixed,45,11.0
+MSSD Combined,Mixed,46,13.0
+MSSD Combined,Mixed,47,14.0
+MSSD Combined,Mixed,48,11.0
+MSSD Combined,Mixed,49,9.0
